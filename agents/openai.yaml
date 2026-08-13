@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Boot Diagnostics"
+  short_description: "Diagnose slow Windows startup safely and explain the cause"
+  default_prompt: "Use $windows-boot-diagnostics to inspect this Windows PC, compare boot performance, and recommend safe next steps."

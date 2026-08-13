@@ -20,6 +20,14 @@
 
 這個 Skill 不會把 Defender 即時防護、竄改防護、TPM、BitLocker、Windows Update 核心服務、儲存驅動程式或防火牆列為一般優化項目。Google Drive 若是工作所需，也不會建議直接停用，而是先調整同步範圍、離線檔案、頻寬與繁重工作時段。
 
+### 使用前警語
+
+本 Skill 主要提供診斷與建議，不代表所有電腦都適用相同設定。涉及防毒、TPM、BitLocker、Windows Update、系統服務、登錄檔或同步資料的操作，請先確認用途並備份重要資料。除非清楚知道影響，請不要任意關閉 Defender 即時防護、竄改防護、TPM、BitLocker、核心更新服務，或刪除 Google Drive 同步快取。若需要修改系統設定，建議一次只改一項，並保留復原方式。
+
+### 使用前警語
+
+本 Skill 主要提供診斷與建議，不代表所有電腦都適用相同設定。涉及防毒、TPM、BitLocker、Windows Update、系統服務、登錄檔或同步資料的操作，請先確認用途並備份重要資料。除非清楚知道影響，請不要任意關閉 Defender 即時防護、竄改防護、TPM、BitLocker、核心更新服務，或刪除 Google Drive 同步快取。若需要修改系統設定，建議一次只改一項，並保留復原方式。
+
 ## 使用方式
 
 將 `windows-boot-diagnostics` 資料夾放入 Agent 的 Skill 目錄，讓 Agent 載入其中的 `SKILL.md`。各家 Agent 可以忽略 `agents/openai.yaml`，直接依照標準 `SKILL.md`、參考文件與 PowerShell 腳本執行。
